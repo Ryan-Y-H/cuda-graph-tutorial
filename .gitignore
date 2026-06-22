@@ -1,0 +1,30 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++ build artifacts
+demos/cpp/demo01
+demos/cpp/demo02
+demos/cpp/demo03
+demos/cpp/demo08
+demos/cpp/demo13
+*.o
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python env
+venv/
+.venv/
+*.egg-info/
+
+# Nsight Systems profiles
+*.nsys-rep
+*.sqlite
